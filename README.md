@@ -7,4 +7,5 @@ Level 2: Project-Folders for different playgrounds
 
 # 2. Listed playgrounds
 
-Project-Arduino-Blink_LED
+Project-Arduino-Blink_LED - Easy
+Project-Arduino-Blink2LED - Easy
